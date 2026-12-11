@@ -482,7 +482,7 @@ netstat -tulnp | grep 22
 nc -zv -w 3 192.196.2.130 22 
 
 # tes dari rhodes ke srv-yan di layanan berbeda
-nc -zv -w 3 192.196.2.130 22
+nc -zv -w 3 192.196.2.130 21
 
 # both expected fail
 ```
